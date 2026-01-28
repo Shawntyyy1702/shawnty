@@ -1,0 +1,6 @@
+ .about-bg {
+  background: #f9f4ef; /* a soft, off-white background */
+  background-image: url('/public/scrapbook-paper.jpg'); /* optional texture */
+  background-size: cover;
+  background-attachment: fixed;
+}

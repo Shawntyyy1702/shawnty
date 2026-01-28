@@ -1,0 +1,131 @@
+.certificates-bg {
+  background: #f9f4ef;
+  background-image: url('/scrapbook-paper.jpg');
+  background-size: cover;
+  background-attachment: fixed;
+  min-height: 100vh;
+  padding: 40px;
+  text-align: center;
+}
+
+.certificates-title {
+  display: inline-block;           /* shrink to text width */
+  background-color: #f9d1a7;       /* soft paper color */
+  padding: 10px 20px;              /* some spacing around text */
+  border: 2px dashed #8b5e3c;      /* cute scrapbook border */
+  border-radius: 12px;             /* rounded corners */
+  font-family: cursive;            /* match navbar style */
+  font-size: 2rem;
+  box-shadow: 3px 3px 0 rgba(0,0,0,0.25); /* small drop shadow */
+  position: relative;
+  margin-bottom: 30px;             /* space below heading */
+  z-index: 1;
+}
+
+/* Optional: add a “washi tape” effect on top-left corner */
+.certificates-title::before {
+  content: '';
+  position: absolute;
+  top: -8px;
+  left: -8px;
+  width: 40px;
+  height: 12px;
+  background-color: #fbc78a;        /* tape color */
+  transform: rotate(-15deg);
+  border-radius: 2px;
+  box-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+  z-index: -1;
+}
+
+
+.certificates-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.certificate-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.certificate-image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.view-btn {
+  margin-top: 8px;
+  padding: 4px 8px;
+  font-size: 0.8rem;
+  background-color: #f9d1a7;
+  border: 1px solid #8b5e3c;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: cursive;
+  transition: transform 0.2s;
+}
+
+.view-btn:hover {
+  transform: scale(1.05);
+  background-color: #fbc78a;
+}
+
+/* Modal overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.85); /* dark background for focus */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 10px; /* small spacing around image */
+}
+
+/* Modal content */
+.modal-content {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain; /* scale to fit viewport without cropping */
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+/* Close button */
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #f9d1a7;
+  border: 1px solid #8b5e3c;
+  border-radius: 50%;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-family: cursive;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  transition: transform 0.2s;
+}
+
+.modal-close:hover {
+  transform: scale(1.2);
+  background-color: #fbc78a;
+}

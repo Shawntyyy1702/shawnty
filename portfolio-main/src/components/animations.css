@@ -1,0 +1,83 @@
+@keyframes typewriter {
+ from { width: 0; }
+ to { width: 100%; }
+}
+
+@keyframes blink {
+ 50% { border-color: transparent; }
+}
+
+
+.typewriter {
+ overflow: hidden;
+ white-space: nowrap;
+ display: inline-block;
+ border-right: 3px solid brown;
+ animation: typewriter 2.5s steps(30, end) forwards, blink 0.75s step-end infinite;
+}
+
+.delay {
+ animation-delay: 2.8s;
+}
+
+/* Scrapbook-style background */
+.scrapbook-bg {
+ background-image: url('/public/scrapbook-paper.jpg'); /* Replace with your image path */
+ background-size: cover;
+ background-position: center;
+ background-repeat: repeat;
+}
+
+/* Floating card animation */
+@keyframes floaty {
+ 0%, 100% { transform: rotate(1deg) translateY(0px); }
+ 50% { transform: rotate(-1deg) translateY(-4px); }
+}
+
+.floaty {
+ animation: floaty 4s ease-in-out infinite;
+}
+
+/* Washi tape effect on card */
+.washi-tape::before, .washi-tape::after {
+ content: '';
+ position: absolute;
+ width: 60px;
+ height: 20px;
+ background: url('/public/washi.jpg') no-repeat center/cover; /* Replace with your washi tape PNG */
+ z-index: 10;
+}
+.washi-tape::before {
+ top: -10px;
+ left: -10px;
+ transform: rotate(-15deg);
+}
+.washi-tape::after {
+ top: -10px;
+ right: -10px;
+ transform: rotate(15deg);
+}
+
+/* Sticky Note Shadow and Vibe */
+.sticky-note {
+ position: relative;
+ font-family: 'Cursive', sans-serif;
+ box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.2);
+}
+
+/* Pin Dot to simulate thumbtack */
+.pin-dot {
+ background-color: #b91c1c;
+ border: 1px solid #6b0f0f;
+ box-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+ border-radius: 9999px;
+}
+
+
+/* Background for navbar */
+.navbar-bg {
+ background-image: url('/public/scrap2.jpg'); /* Use a corkboard texture here */
+ background-size: cover;
+ background-position: center;
+ background-repeat: repeat;
+}
